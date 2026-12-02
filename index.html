@@ -1323,6 +1323,34 @@ Tickets   closed this week:
   window.__parse = parse; // for testing
 })();
 </script>
+<!--deep--><section class="ui-deep" aria-label="Format vs minify, side by side"><style>.ui-deep{position:relative;z-index:2;max-width:1080px;margin:40px auto;padding:32px;border-radius:18px;box-sizing:border-box;line-height:1.6;text-align:left;user-select:text;-webkit-user-select:text;font-size:15.5px}.ui-deep h2{font-size:22px;font-weight:700;margin:30px 0 12px;line-height:1.3;text-transform:none;letter-spacing:0}.ui-deep h2:first-of-type{margin-top:0}.ui-deep p{margin:0 0 14px;max-width:78ch}.ui-deep ul{margin:0 0 22px;padding-left:22px;display:grid;gap:6px}.ui-deep details{border-top:1px solid var(--dl);padding:12px 0}.ui-deep details:last-of-type{border-bottom:1px solid var(--dl)}.ui-deep summary{cursor:pointer;font-weight:600}.ui-deep details p{margin:6px 0 0}.ui-deep code{font-family:ui-monospace,Consolas,monospace;font-size:.92em;background:rgba(127,127,127,.15);border-radius:6px;padding:1px 5px}.ui-deep a{color:inherit}@media (max-width:640px){.ui-deep{margin:24px 12px;padding:20px}}.ui-deep{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.13);color:#eceef6;--dl:rgba(255,255,255,.15)}</style><style>
+.vz{margin:6px 0 30px;display:grid;gap:12px}
+.vz-cards{grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+.vz-card{border:1px solid rgba(127,127,127,.35);border-radius:14px;padding:14px 12px;text-align:center;background:rgba(127,127,127,.06)}
+.vz-card b{display:block;font-size:14px;margin-top:8px}
+.vz-card small{display:block;opacity:.75;font-size:12.5px;line-height:1.4;margin-top:2px}
+.vz-cap{font-size:13px;opacity:.7;margin:-18px 0 28px!important}
+.vz-flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.vz-chip{border:1px solid rgba(127,127,127,.45);border-radius:99px;padding:8px 14px;font-weight:600;font-size:14px;position:relative}
+.vz-arrow{opacity:.5}
+.vz-legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;opacity:.85}
+.vz-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+@media (prefers-reduced-motion:reduce){.vz *{animation:none!important}}
+</style><h2>Format vs minify, side by side</h2><div class="vz" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><div><b style="font-size:13px;opacity:.75">Minified (small, hard to read)</b><pre style="margin:0;padding:12px 14px;border-radius:10px;background:rgba(127,127,127,.12);font:13px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre">{&quot;user&quot;:{&quot;id&quot;:7,&quot;name&quot;:&quot;Ana&quot;,&quot;roles&quot;:[&quot;admin&quot;,&quot;editor&quot;],&quot;active&quot;:true}}</pre></div><div><b style="font-size:13px;opacity:.75">Formatted (easy to read)</b><pre style="margin:0;padding:12px 14px;border-radius:10px;background:rgba(127,127,127,.12);font:13px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre">{
+  &quot;user&quot;: {
+    &quot;id&quot;: 7,
+    &quot;name&quot;: &quot;Ana&quot;,
+    &quot;roles&quot;: [&quot;admin&quot;, &quot;editor&quot;],
+    &quot;active&quot;: true
+  }
+}</pre></div></div><p>Formatting adds line breaks and indentation so people can read and review the code. Minifying removes them so files are smaller and load faster. Same data, two jobs.</p><h2>The most common JSON errors</h2><div class="vz" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))"><div><b style="font-size:13px;opacity:.75">Invalid</b><pre style="margin:0;padding:12px 14px;border-radius:10px;background:rgba(127,127,127,.12);font:13px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre">{
+  &#x27;name&#x27;: &#x27;Ana&#x27;,
+  &quot;age&quot;: 30,
+  // comment
+}</pre></div><div><b style="font-size:13px;opacity:.75">Valid</b><pre style="margin:0;padding:12px 14px;border-radius:10px;background:rgba(127,127,127,.12);font:13px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:pre">{
+  &quot;name&quot;: &quot;Ana&quot;,
+  &quot;age&quot;: 30
+}</pre></div></div><ul><li><b>Single quotes:</b> JSON needs double quotes around keys and text.</li><li><b>Trailing commas:</b> no comma after the last item.</li><li><b>Comments:</b> plain JSON does not allow them.</li><li><b>Unquoted keys:</b> every key must be in double quotes.</li></ul><h2>Why consistent formatting matters</h2><div class="vz vz-cards" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))"><div class="vz-card" style="border-top:4px solid #4f9cf9"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#4f9cf9" opacity=".18"/><text x="20" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#4f9cf9">≡</text></svg><b>Easier reviews</b><small>Changes stand out instead of hiding in messy spacing</small></div><div class="vz-card" style="border-top:4px solid #22c55e"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#22c55e" opacity=".18"/><text x="20" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#22c55e">✓</text></svg><b>Fewer bugs</b><small>Wrong nesting is obvious when indented</small></div><div class="vz-card" style="border-top:4px solid #f59e0b"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#f59e0b" opacity=".18"/><text x="20" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#f59e0b">±</text></svg><b>Cleaner diffs</b><small>Version control shows only real changes</small></div><div class="vz-card" style="border-top:4px solid #a855f7"><svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#a855f7" opacity=".18"/><text x="20" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#a855f7">⚙</text></svg><b>Team style</b><small>Everyone's code looks the same</small></div></div><h2>More questions</h2><details><summary>Which indentation should I use?</summary><p>Two spaces is common for JSON, HTML and JavaScript; four spaces is common for Python and SQL. Follow your team&#x27;s style.</p></details><details><summary>Will formatting change how my code runs?</summary><p>No. Formatting only changes spacing and line breaks, not what the code does.</p></details><details><summary>Can it find the exact error?</summary><p>Yes. For languages it validates, it points to the line and column where the problem starts.</p></details></section><!--/deep-->
 <footer class="ui-foot">
   <div class="ui-foot-in">
     <a class="ui-foot-brand" href="https://useful-indeed.com" title="More small, free tools on useful-indeed"><img src="useful-indeed/logo.svg" alt="useful-indeed logo" width="22" height="22"><span>© <span data-ui-year>2026</span> <b>useful-indeed</b></span></a>
