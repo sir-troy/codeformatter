@@ -4,7 +4,7 @@ Format, minify and validate 46 languages in your browser.
 
 **Live:** https://codeformatter.useful-indeed.com
 
-Code Formatter is a single-page beautifier and validator for 46 languages — JSON, YAML, XML, HTML, CSS, JavaScript, TypeScript, Python, Go, Java, C/C++, C#, PHP, Dart, Lua, Shell, many SQL dialects and more. Paste code, pick a language (or let it auto-detect), and get clean, consistently indented output. Errors show the exact line and column.
+Code Formatter is a single-page beautifier and validator for 46 languages — JSON, YAML, XML, HTML, CSS, JavaScript, TypeScript, Python, Go, Java, C/C++, C#, PHP, Dart, Lua, Shell, many SQL dialects and more. Paste code, pick a language (or let it auto-detect), and get clean, consistently indented output. Errors show the exact line and column. It also compares two texts, converts JSON and CSV to other formats, encodes and decodes, tests regex and makes IDs.
 
 ## How to use
 

@@ -4,6 +4,17 @@ window.USEFUL_VERSION_LOG = {
   "app": "Code Formatter",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Compare two texts, and copy the result as a patch",
+        "Convert JSON, CSV, YAML, TypeScript, XML, Markdown and SQL",
+        "Encode and decode: Base64, URL, HTML, JWT, SHA",
+        "Regex tester that cannot freeze the page",
+        "Timestamps, UUIDs and passwords"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
